@@ -1,15 +1,23 @@
 {
   "files": {
-    "main.css": "/gayatri-enclave-fund-manager/static/css/main.e4451229.css",
-    "main.js": "/gayatri-enclave-fund-manager/static/js/main.c3046cd9.js",
-    "static/js/453.8d1507d6.chunk.js": "/gayatri-enclave-fund-manager/static/js/453.8d1507d6.chunk.js",
+    "main.css": "/gayatri-enclave-fund-manager/static/css/main.2eea2761.css",
+    "main.js": "/gayatri-enclave-fund-manager/static/js/main.532a8500.js",
+    "static/js/762.b0d2319c.chunk.js": "/gayatri-enclave-fund-manager/static/js/762.b0d2319c.chunk.js",
+    "static/js/239.63069c71.chunk.js": "/gayatri-enclave-fund-manager/static/js/239.63069c71.chunk.js",
+    "static/js/453.4ed3637f.chunk.js": "/gayatri-enclave-fund-manager/static/js/453.4ed3637f.chunk.js",
+    "static/js/213.96034b42.chunk.js": "/gayatri-enclave-fund-manager/static/js/213.96034b42.chunk.js",
+    "static/js/455.4e3d2677.chunk.js": "/gayatri-enclave-fund-manager/static/js/455.4e3d2677.chunk.js",
     "index.html": "/gayatri-enclave-fund-manager/index.html",
-    "main.e4451229.css.map": "/gayatri-enclave-fund-manager/static/css/main.e4451229.css.map",
-    "main.c3046cd9.js.map": "/gayatri-enclave-fund-manager/static/js/main.c3046cd9.js.map",
-    "453.8d1507d6.chunk.js.map": "/gayatri-enclave-fund-manager/static/js/453.8d1507d6.chunk.js.map"
+    "main.2eea2761.css.map": "/gayatri-enclave-fund-manager/static/css/main.2eea2761.css.map",
+    "main.532a8500.js.map": "/gayatri-enclave-fund-manager/static/js/main.532a8500.js.map",
+    "762.b0d2319c.chunk.js.map": "/gayatri-enclave-fund-manager/static/js/762.b0d2319c.chunk.js.map",
+    "239.63069c71.chunk.js.map": "/gayatri-enclave-fund-manager/static/js/239.63069c71.chunk.js.map",
+    "453.4ed3637f.chunk.js.map": "/gayatri-enclave-fund-manager/static/js/453.4ed3637f.chunk.js.map",
+    "213.96034b42.chunk.js.map": "/gayatri-enclave-fund-manager/static/js/213.96034b42.chunk.js.map",
+    "455.4e3d2677.chunk.js.map": "/gayatri-enclave-fund-manager/static/js/455.4e3d2677.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.e4451229.css",
-    "static/js/main.c3046cd9.js"
+    "static/css/main.2eea2761.css",
+    "static/js/main.532a8500.js"
   ]
 }
